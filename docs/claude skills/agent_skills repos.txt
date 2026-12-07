@@ -1,0 +1,20 @@
+https://github.com/sickn33/agentic-awesome-skills
+
+https://github.com/wshobson/agents
+
+---
+
+
+Fastapi skills:
+
+
+The best one is FastAPI's own official skill, and you can get it without downloading anything.
+
+Best picks
+
+1. Official FastAPI skill (top pick)
+https://github.com/fastapi/fastapi/blob/master/fastapi/.agents/skills/fastapi/SKILL.md
+- The FastAPI team writes it and updates it with each new release.
+- It covers the Annotated style for parameters and dependencies, Pydantic models, streaming and Server-Sent Events, and OpenTelemetry.
+- It ships inside the fastapi package, which is exactly what library-skills looks for. Your project already depends on fastapi>=0.128.0, so this should install it:
+uv sync
